@@ -1,0 +1,121 @@
+transaction_id,student_name,amount,merchant_category,payment_method,day_of_week,expense_category
+TXN0094,Arjun,182.99,Gaming,Card,Monday,Entertainment
+TXN0115,Priya,2107.66,Hospital,Cash,Thursday,Healthcare
+TXN0043,Aarav,447.87,Bookstore,UPI,Monday,Education
+TXN0065,Dev,2893.15,Online Shopping,Card,Thursday,Shopping
+TXN0033,Rohan,274.3,Fuel,UPI,Friday,Transport
+TXN0021,Rohan,130.85,Fuel,Card,Wednesday,Transport
+TXN0081,Dev,336.96,Cinema,Card,Sunday,Entertainment
+TXN0088,Priya,989.07,Events,Card,Wednesday,Entertainment
+TXN0032,Dev,258.75,Auto,UPI,Wednesday,Transport
+TXN0036,Isha,368.63,Bus,Card,Sunday,Transport
+TXN0112,Neha,1685.57,Hospital,Card,Friday,Healthcare
+TXN0038,Karan,268.56,Fuel,Cash,Tuesday,Transport
+TXN0019,Karan,67.73,Grocery Store,UPI,Saturday,Food
+TXN0092,Karan,255.35,Streaming,UPI,Monday,Entertainment
+TXN0111,Priya,2297.8,Pharmacy,Card,Tuesday,Healthcare
+TXN0105,Priya,1698.35,Clinic,UPI,Tuesday,Healthcare
+TXN0071,Arjun,1267.58,Clothing Store,UPI,Wednesday,Shopping
+TXN0120,Ananya,1379.4,Diagnostic Lab,UPI,Tuesday,Healthcare
+TXN0091,Arjun,509.63,Streaming,UPI,Monday,Entertainment
+TXN0037,Rohan,72.91,Taxi,Card,Tuesday,Transport
+TXN0026,Rahul,196.99,Taxi,Card,Wednesday,Transport
+TXN0089,Priya,306.36,Gaming,Card,Wednesday,Entertainment
+TXN0030,Neha,11.59,Metro,Card,Sunday,Transport
+TXN0066,Rohan,2719.59,Electronics,Card,Wednesday,Shopping
+TXN0020,Neha,255.51,Cafe,UPI,Wednesday,Food
+TXN0053,Arjun,579.75,Bookstore,UPI,Sunday,Education
+TXN0012,Simran,69.65,Restaurant,Cash,Monday,Food
+TXN0072,Isha,3569.88,Online Shopping,Card,Wednesday,Shopping
+TXN0058,Karan,1166.73,Bookstore,Net Banking,Saturday,Education
+TXN0047,Neha,4056.74,Stationery,UPI,Monday,Education
+TXN0106,Aarav,163.22,Diagnostic Lab,Cash,Sunday,Healthcare
+TXN0014,Dev,505.44,Restaurant,Cash,Wednesday,Food
+TXN0008,Ananya,88.26,Cafe,UPI,Wednesday,Food
+TXN0087,Simran,174.31,Cinema,Card,Tuesday,Entertainment
+TXN0009,Ananya,374.12,Canteen,Card,Thursday,Food
+TXN0040,Rahul,497.62,Metro,Cash,Friday,Transport
+TXN0010,Arjun,101.15,Cafe,UPI,Friday,Food
+TXN0041,Neha,692.92,Stationery,UPI,Wednesday,Education
+TXN0013,Priya,523.9,Cafe,Cash,Thursday,Food
+TXN0016,Rohan,334.46,Restaurant,UPI,Thursday,Food
+TXN0079,Ananya,2371.79,Online Shopping,Card,Tuesday,Shopping
+TXN0113,Simran,2235.45,Diagnostic Lab,Cash,Thursday,Healthcare
+TXN0045,Karan,3377.99,Stationery,Net Banking,Tuesday,Education
+TXN0005,Simran,340.62,Restaurant,Cash,Friday,Food
+TXN0064,Rahul,2663.76,Electronics,Card,Tuesday,Shopping
+TXN0015,Priya,412.0,Canteen,Card,Saturday,Food
+TXN0023,Priya,498.69,Auto,Card,Thursday,Transport
+TXN0104,Dev,257.75,Hospital,UPI,Sunday,Healthcare
+TXN0093,Meera,549.75,Streaming,Card,Friday,Entertainment
+TXN0048,Dev,2212.15,Printing Shop,Card,Thursday,Education
+TXN0002,Rohan,449.79,Canteen,Card,Thursday,Food
+TXN0031,Rohan,258.76,Bus,Card,Wednesday,Transport
+TXN0006,Karan,491.38,Canteen,UPI,Saturday,Food
+TXN0061,Isha,3420.24,Clothing Store,Cash,Monday,Shopping
+TXN0083,Rohan,1114.63,Gaming,UPI,Sunday,Entertainment
+TXN0027,Arjun,431.78,Bus,Card,Saturday,Transport
+TXN0102,Priya,1103.23,Hospital,Card,Thursday,Healthcare
+TXN0108,Rahul,1261.22,Clinic,UPI,Saturday,Healthcare
+TXN0077,Rohan,2990.8,Footwear,Cash,Monday,Shopping
+TXN0025,Rohan,398.12,Taxi,Card,Monday,Transport
+TXN0057,Simran,4790.86,Printing Shop,UPI,Tuesday,Education
+TXN0068,Priya,2072.95,Online Shopping,Card,Monday,Shopping
+TXN0085,Ananya,949.74,Events,Cash,Sunday,Entertainment
+TXN0067,Isha,136.33,Clothing Store,UPI,Friday,Shopping
+TXN0059,Arjun,398.69,Online Course,UPI,Monday,Education
+TXN0028,Isha,344.04,Fuel,Cash,Sunday,Transport
+TXN0042,Aarav,2982.71,Stationery,Net Banking,Tuesday,Education
+TXN0109,Simran,63.58,Pharmacy,Card,Tuesday,Healthcare
+TXN0034,Ananya,249.42,Bus,Cash,Sunday,Transport
+TXN0007,Rahul,223.94,Restaurant,UPI,Sunday,Food
+TXN0024,Isha,380.33,Bus,UPI,Saturday,Transport
+TXN0084,Rohan,1063.63,Cinema,UPI,Saturday,Entertainment
+TXN0018,Aarav,160.56,Canteen,Cash,Thursday,Food
+TXN0055,Rahul,4521.97,Stationery,Card,Monday,Education
+TXN0011,Karan,502.76,Grocery Store,Card,Tuesday,Food
+TXN0082,Arjun,1066.75,Events,Cash,Saturday,Entertainment
+TXN0073,Meera,921.46,Electronics,UPI,Saturday,Shopping
+TXN0076,Aarav,1400.87,Online Shopping,Cash,Wednesday,Shopping
+TXN0051,Priya,2727.8,Stationery,Card,Tuesday,Education
+TXN0114,Rohan,1871.96,Diagnostic Lab,Card,Wednesday,Healthcare
+TXN0101,Karan,1044.88,Pharmacy,Card,Wednesday,Healthcare
+TXN0080,Aarav,1302.21,Clothing Store,Card,Tuesday,Shopping
+TXN0017,Rahul,183.87,Restaurant,Card,Wednesday,Food
+TXN0060,Meera,2436.26,Stationery,UPI,Friday,Education
+TXN0022,Simran,296.45,Fuel,Cash,Wednesday,Transport
+TXN0052,Karan,2366.88,Bookstore,Card,Sunday,Education
+TXN0086,Simran,982.36,Streaming,UPI,Sunday,Entertainment
+TXN0044,Aarav,4312.21,Bookstore,Net Banking,Tuesday,Education
+TXN0103,Neha,1705.29,Diagnostic Lab,Cash,Tuesday,Healthcare
+TXN0004,Meera,45.13,Restaurant,Card,Saturday,Food
+TXN0117,Karan,624.51,Hospital,Card,Friday,Healthcare
+TXN0056,Rahul,1399.49,Printing Shop,Card,Thursday,Education
+TXN0035,Karan,127.33,Auto,Card,Monday,Transport
+TXN0100,Dev,910.35,Gaming,Cash,Friday,Entertainment
+TXN0063,Priya,2357.78,Clothing Store,Cash,Monday,Shopping
+TXN0029,Dev,176.69,Metro,Cash,Tuesday,Transport
+TXN0078,Isha,393.45,Online Shopping,Cash,Monday,Shopping
+TXN0070,Arjun,2843.81,Clothing Store,Cash,Sunday,Shopping
+TXN0095,Simran,551.47,Gaming,Card,Thursday,Entertainment
+TXN0096,Isha,1141.21,Streaming,Cash,Wednesday,Entertainment
+TXN0069,Priya,1541.16,Online Shopping,Card,Sunday,Shopping
+TXN0119,Rohan,1780.73,Pharmacy,Card,Thursday,Healthcare
+TXN0118,Isha,389.02,Clinic,Card,Saturday,Healthcare
+TXN0097,Dev,1025.22,Streaming,Cash,Wednesday,Entertainment
+TXN0039,Arjun,380.08,Auto,Card,Wednesday,Transport
+TXN0046,Simran,4684.02,Printing Shop,UPI,Sunday,Education
+TXN0001,Dev,93.46,Grocery Store,UPI,Tuesday,Food
+TXN0062,Dev,3461.09,Footwear,UPI,Friday,Shopping
+TXN0049,Simran,365.44,Bookstore,UPI,Thursday,Education
+TXN0074,Dev,3426.36,Footwear,Card,Sunday,Shopping
+TXN0098,Dev,519.65,Events,Cash,Wednesday,Entertainment
+TXN0110,Rohan,2020.07,Diagnostic Lab,UPI,Friday,Healthcare
+TXN0003,Aarav,46.98,Restaurant,UPI,Friday,Food
+TXN0090,Karan,1044.01,Streaming,Card,Saturday,Entertainment
+TXN0075,Aarav,459.96,Footwear,Card,Monday,Shopping
+TXN0099,Arjun,196.38,Events,Cash,Thursday,Entertainment
+TXN0116,Dev,636.15,Diagnostic Lab,UPI,Saturday,Healthcare
+TXN0050,Simran,1762.58,Bookstore,UPI,Tuesday,Education
+TXN0054,Priya,914.92,Printing Shop,Card,Tuesday,Education
+TXN0107,Isha,1165.77,Clinic,Cash,Saturday,Healthcare
